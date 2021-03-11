@@ -49,13 +49,13 @@ Structure:
 
 Core:
 =====
-### [Engine:](https://github.com/1Programm/PlusT/wiki/Engine)
+### [Engine:](https://github.com/1Programm/PlusT/wiki/%5BCore%5D-Engine)
 The core which controlls the work and communication between the sub systems. Also an abstract starting point to implement your games on.
 
-### [MessageBus:](https://github.com/1Programm/PlusT/wiki/MessageBus)
+### [MessageBus:](https://github.com/1Programm/PlusT/wiki/%5BCore%5D-MessageBus)
 Utility - Classes for sending Messages.
 
-### [Framework:](https://github.com/1Programm/PlusT/wiki/Framework)
+### [Framework:](https://github.com/1Programm/PlusT/wiki/%5BCore%5D-Framework)
 The basic tools for rendering, sound, input and the basic GameObject - Classes
 
 Systems:
