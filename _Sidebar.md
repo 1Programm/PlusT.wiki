@@ -26,6 +26,9 @@ PlusT - Wiki - Index
 </details>
 
 <details> <summary>Systems</summary>
+<ul>
+
+  <li>
   <details> <summary>Framework</summary>
   <ul>
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Framework">Details</a></li>
@@ -33,7 +36,9 @@ PlusT - Wiki - Index
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Framework-impl">Implementation</a></li>
   </ul>
   </details>
+  </li>
 
+  <li>
   <details> <summary>Scene</summary>
   <ul>
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Scene">Details</a></li>
@@ -41,7 +46,9 @@ PlusT - Wiki - Index
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Scene-impl">Implementation</a></li>
   </ul>
   </details>
+  </li>
 
+  <li>
   <details> <summary>Objects</summary>
   <ul>
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Objects">Details</a></li>
@@ -49,7 +56,9 @@ PlusT - Wiki - Index
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Objects-impl">Implementation</a></li>
   </ul>
   </details>
+  </li>
 
+  <li>
   <details> <summary>Collision</summary>
   <ul>
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Collision">Details</a></li>
@@ -57,7 +66,9 @@ PlusT - Wiki - Index
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Collision-impl">Implementation</a></li>
   </ul>
   </details>
+  </li>
 
+  <li>
   <details> <summary>Input</summary>
   <ul>
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Input">Details</a></li>
@@ -65,7 +76,9 @@ PlusT - Wiki - Index
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Input-impl">Implementation</a></li>
   </ul>
   </details>
+  </li>
 
+  <li>
   <details> <summary>Sound</summary>
   <ul>
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Sound">Details</a></li>
@@ -73,7 +86,9 @@ PlusT - Wiki - Index
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Sound-impl">Implementation</a></li>
   </ul>
   </details>
+  </li>
 
+  <li>
   <details> <summary>Animation</summary>
   <ul>
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Animation">Details</a></li>
@@ -81,4 +96,7 @@ PlusT - Wiki - Index
   <li><a href="https://github.com/1Programm/PlusT/wiki/%5BSystem%5D-Animation-impl">Implementation</a></li>
   </ul>
   </details>
+  </li>
+
+</ul>
 </details>
