@@ -1,6 +1,7 @@
 # Plus 2.0 - 2D Game Engine
 An Engine which consists of multiple sub - systems. All Systems can be changed and implemented by yourself. The basic implementations are provided.
 
+<br/><br/>
 
 Structure:
 ==========
@@ -47,6 +48,8 @@ Structure:
 | | | | |
 | Framework (fw)| Core | [\[plust-fw-api\]](https://github.com/1Programm/PlusT/tree/master/plust-fw-api) | [\[plust-fw-lwjgl\]](https://github.com/1Programm/PlusT/tree/master/plust-fw-lwjgl) [\[plust-fw-swing\]](https://github.com/1Programm/PlusT/tree/master/plust-fw-swing) |
 
+<br/><br/>
+
 Core:
 =====
 ### [Engine:](https://github.com/1Programm/PlusT/wiki/%5BCore%5D-Engine)
@@ -57,6 +60,8 @@ Utility - Classes for sending Messages.
 
 ### [Framework:](https://github.com/1Programm/PlusT/wiki/%5BCore%5D-Framework)
 The basic tools for rendering, sound, input and the basic GameObject - Classes
+
+<br/><br/>
 
 Systems:
 ========
