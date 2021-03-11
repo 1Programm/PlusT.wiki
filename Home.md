@@ -1,7 +1,7 @@
 # Plus 2.0 - 2D Game Engine
 An Engine which consists of multiple sub - systems. All Systems can be changed and implemented by yourself. The basic implementations are provided.
 
-<br/><br/>
+<br/>
 
 Structure:
 ==========
